@@ -86,6 +86,13 @@ Launch the web application:
 ```bash
 streamlit run app.py
 ```
+## Confusion Matrix
+
+<img width="700" height="470" alt="image" src="https://github.com/user-attachments/assets/29536e34-3ac9-40b8-b9ee-481794469467" />
+
+## Pair Plot
+
+<img width="700" height="470" alt="image" src="https://github.com/user-attachments/assets/b695a5cd-edba-45db-81e5-6d9caa519ad5" />
 
 ## 📈 Dataset
 
